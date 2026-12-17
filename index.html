@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PIMS — Retail Pharmacy Inventory Management System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="pharmacy.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a href="index.html" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <span class="material-symbols-outlined">local_pharmacy</span>
+            </span>
+            <span class="brand-text">
+              <strong>PIMS</strong>
+              <small>Pharmacy Management</small>
+            </span>
+          </a>
+
+          <nav class="site-nav" aria-label="Landing navigation">
+            <a href="#capabilities">Capabilities</a>
+            <a href="#fefo">FEFO Safety</a>
+            <a href="#roles">6 Staff Roles</a>
+            <a href="#ethiopia">Local Ready</a>
+          </nav>
+
+          <div class="header-actions">
+            <a href="login.html" class="btn btn-secondary">Staff login</a>
+            <a href="dashboard.html" class="btn btn-primary">
+              <span>Open dashboard</span>
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >arrow_forward</span
+              >
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main id="top" class="site-main">
+        <section class="hero container">
+          <div class="hero-copy">
+            <span class="pill pill-success">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >verified_user</span
+              >
+              Built for Ethiopian Retail Pharmacies
+            </span>
+
+            <h1>Right medicine, right batch, zero shelf waste.</h1>
+
+            <p class="lead">
+              Centralize inventory, enforce WHO First-Expiry First-Out (FEFO)
+              dispensing, speed up barcode POS with Telebirr &amp; CBE Birr, and
+              protect your margins from a single reliable system.
+            </p>
+
+            <div class="hero-cta">
+              <a href="login.html" class="btn btn-primary btn-lg">
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >login</span
+                >
+                <span>Sign in to pharmacy</span>
+              </a>
+              <a href="pos.html" class="btn btn-secondary btn-lg">
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >point_of_sale</span
+                >
+                <span>Try POS checkout</span>
+              </a>
+            </div>
+
+            <dl class="hero-metrics">
+              <div>
+                <dt>18 Modules</dt>
+                <dd>End-to-end ERP</dd>
+              </div>
+              <div>
+                <dt>100% FEFO</dt>
+                <dd>Expired sales blocked</dd>
+              </div>
+              <div>
+                <dt>Offline POS</dt>
+                <dd>Auto-sync queue</dd>
+              </div>
+            </dl>
+          </div>
+
+          <figure class="hero-media">
+            <img
+              src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=1200&q=80"
+              alt="Pharmacist organizing prescription medication boxes behind a retail pharmacy counter"
+              width="1200"
+              height="800"
+            />
+          </figure>
+        </section>
+        <section id="capabilities" class="capabilities-section">
+          <div class="container">
+            <header class="section-heading">
+              <h2>
+                Practical solutions for daily counter &amp; back-office work
+              </h2>
+              <p>
+                Designed to prevent human errors, eliminate manual ledger
+                mistakes, and stop stockouts.
+              </p>
+            </header>
+
+            <div class="card-grid">
+              <article class="feature-card">
+                <img
+                  src="https://images.unsplash.com/photo-1576602976047-174e57a47881?auto=format&fit=crop&w=800&q=80"
+                  alt="Retail pharmacy counter and dispensing area"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <span class="icon-box icon-teal" aria-hidden="true">
+                    <span class="material-symbols-outlined"
+                      >qr_code_scanner</span
+                    >
+                  </span>
+                  <h3>Fast Barcode POS</h3>
+                  <p>
+                    Scan boxes, strips, or tablets with automatic unit
+                    conversion and Telebirr/CBE Birr receipts.
+                  </p>
+                </div>
+              </article>
+
+              <article class="feature-card">
+                <img
+                  src="https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=800&q=80"
+                  alt="Medicine blister packs and pharmacy shelf boxes"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <span class="icon-box icon-amber" aria-hidden="true">
+                    <span class="material-symbols-outlined">schedule</span>
+                  </span>
+                  <h3>30 / 60 / 90d Expiry Alerts</h3>
+                  <p>
+                    Track every delivery batch separately and quarantine expired
+                    stock before it reaches a patient.
+                  </p>
+                </div>
+              </article>
+
+              <article class="feature-card">
+                <img
+                  src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80"
+                  alt="Financial ledger and margin calculation reports"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <span class="icon-box icon-green" aria-hidden="true">
+                    <span class="material-symbols-outlined"
+                      >account_balance_wallet</span
+                    >
+                  </span>
+                  <h3>True Profit &amp; Valuation</h3>
+                  <p>
+                    Calculate Gross &amp; Net Profit using actual batch purchase
+                    costs and recorded expenses.
+                  </p>
+                </div>
+              </article>
+
+              <article class="feature-card">
+                <img
+                  src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80"
+                  alt="Smartphone displaying daily pharmacy metrics"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <span class="icon-box icon-teal" aria-hidden="true">
+                    <span class="material-symbols-outlined">smartphone</span>
+                  </span>
+                  <h3>Owner Mobile View</h3>
+                  <p>
+                    Check daily ETB sales, low-stock alerts, and staff activity
+                    logs right from your phone.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="fefo" class="fefo-section container">
+          <figure class="fefo-media">
+            <img
+              src="https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&w=1000&q=80"
+              alt="Labeled pharmacy stock shelves organized by batch expiration date"
+              loading="lazy"
+            />
+          </figure>
+
+          <div class="fefo-copy">
+            <span class="pill pill-amber">WHO-Aligned Stock Rotation</span>
+            <h2>Batch-level FEFO protection built into every sale</h2>
+            <p>
+              Every delivery is recorded as its own batch with its own purchase
+              cost and expiration date. At checkout, PIMS automatically selects
+              the earliest-expiring eligible batch and hard-blocks expired or
+              quarantined stock.
+            </p>
+            <div class="fefo-actions">
+              <a href="batches-fefo.html" class="btn btn-secondary">
+                <span>Inspect FEFO queue</span>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >arrow_forward</span
+                >
+              </a>
+              <a href="mobile-dashboard.html" class="btn btn-secondary"
+                >Preview Mobile Owner App</a
+              >
+            </div>
+          </div>
+        </section>
+        <section id="roles" class="roles-section">
+          <div class="container roles-grid">
+            <div class="roles-overview">
+              <span class="pill pill-teal">Role-Based Access Control</span>
+              <h2>6 dedicated roles, zero overlap</h2>
+              <p>
+                Each team member sees only the tools and approvals required for
+                their shift—from counter cashiers to licensed pharmacists and
+                owners.
+              </p>
+              <ul class="role-list">
+                <li>
+                  <strong>Owner / Admin</strong> — Full valuation, profit
+                  reports, staff permissions &amp; audit logs
+                </li>
+                <li>
+                  <strong>Licensed Pharmacist</strong> — Rx verification, return
+                  inspection &amp; expired quarantine
+                </li>
+                <li>
+                  <strong>Stock Manager</strong> — Purchase orders, goods
+                  receiving &amp; physical cycle counts
+                </li>
+                <li>
+                  <strong>POS Cashier</strong> — Fast barcode checkout,
+                  Telebirr/CBE Birr &amp; shift cash-up
+                </li>
+                <li>
+                  <strong>Accountant</strong> — Tax-exempt essential medicine
+                  ledgers &amp; expense reconciliation
+                </li>
+                <li>
+                  <strong>Auditor (Read-Only)</strong> — Immutable transaction
+                  &amp; batch history inspection
+                </li>
+              </ul>
+            </div>
+
+            <aside id="ethiopia" class="local-card">
+              <h3>Built for Ethiopian Pharmacy Operations</h3>
+              <ul class="checklist">
+                <li>
+                  <strong>ETB Currency &amp; Formatting</strong> — Clear Birr
+                  totals with batch-level unit cost tracking
+                </li>
+                <li>
+                  <strong>Telebirr &amp; CBE Birr Ready</strong> — Built-in
+                  payment split and receipt reference logging
+                </li>
+                <li>
+                  <strong>Dual Calendar Support</strong> — Gregorian &amp;
+                  Ethiopian calendar dates on reports and batch labels
+                </li>
+                <li>
+                  <strong>Offline-First POS Queue</strong> — Keep dispensing
+                  during internet drops with automatic sync
+                </li>
+              </ul>
+              <a href="login.html" class="btn btn-primary"
+                >Launch Selam Pharmacy Demo</a
+              >
+            </aside>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <span>PIMS · Retail Pharmacy Inventory Management System</span>
+          <span>ETB · Telebirr · CBE Birr · Ethiopian Calendar Ready</span>
+        </div>
+      </footer>
+    </div>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>

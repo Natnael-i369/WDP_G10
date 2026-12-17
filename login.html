@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Staff Login — PIMS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="pharmacy.css" />
+  </head>
+  <body>
+    <main class="auth-page">
+      <div class="auth-card">
+        <section class="auth-visual">
+          <div class="auth-visual-top">
+            <a href="index.html" class="brand brand-light">
+              <span class="brand-mark" aria-hidden="true">
+                <span class="material-symbols-outlined">local_pharmacy</span>
+              </span>
+              <span class="brand-text">
+                <strong>PIMS</strong>
+              </span>
+            </a>
+            <span class="pill pill-dark">Offline-Ready</span>
+          </div>
+
+          <figure class="auth-photo">
+            <img
+              src="https://images.unsplash.com/photo-1576602976047-174e57a47881?auto=format&fit=crop&w=1000&q=80"
+              alt="Bright modern retail pharmacy counter and medicine shelves"
+            />
+          </figure>
+
+          <div class="auth-visual-copy">
+            <h1>Selam Pharmacy · Addis Ababa</h1>
+            <p>
+              Role-based access ensures cashiers, pharmacists, stock managers,
+              accountants, and owners see the exact tools they need.
+            </p>
+          </div>
+        </section>
+        <section class="auth-form-panel">
+          <header class="auth-header">
+            <h2>Sign in to your shift</h2>
+            <p>Select your staff role or enter your pharmacy credentials.</p>
+          </header>
+          <div class="role-presets" role="group" aria-label="Role preset">
+            <span class="field-label">Role preset</span>
+            <div class="chip-row">
+              <button
+                type="button"
+                class="chip is-active"
+                data-role-email="abebe@selampharma.et"
+              >
+                Owner
+              </button>
+              <button
+                type="button"
+                class="chip"
+                data-role-email="abel@selampharma.et"
+              >
+                Pharmacist
+              </button>
+              <button
+                type="button"
+                class="chip"
+                data-role-email="mekdes@selampharma.et"
+              >
+                Stock Mgr
+              </button>
+              <button
+                type="button"
+                class="chip"
+                data-role-email="hanna@selampharma.et"
+              >
+                Cashier
+              </button>
+              <button
+                type="button"
+                class="chip"
+                data-role-email="yonas@selampharma.et"
+              >
+                Accountant
+              </button>
+            </div>
+          </div>
+
+          <form
+            id="staff-login-form"
+            class="auth-form"
+            action="dashboard.html"
+            method="get"
+          >
+            <div class="form-field">
+              <label for="login-branch">Branch location</label>
+              <select id="login-branch" name="branch">
+                <option value="bahir-dar">
+                  Bahir-dar · Main Branch (papires)
+                </option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="login-email">Staff email</label>
+              <input
+                id="login-email"
+                name="email"
+                type="email"
+                value="g10@pharma.et"
+                autocomplete="username"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <div class="field-label-row">
+                <label for="login-password">Password</label>
+                <a href="#reset" class="inline-link">Reset password?</a>
+              </div>
+              <div class="password-field">
+                <input
+                  id="login-password"
+                  name="password"
+                  type="password"
+                  value="••••••••••••"
+                  autocomplete="current-password"
+                  required
+                />
+                <button
+                  type="button"
+                  id="toggle-password"
+                  class="icon-btn"
+                  aria-label="Show password"
+                  aria-pressed="false"
+                >
+                  <span class="material-symbols-outlined" aria-hidden="true"
+                    >visibility</span
+                  >
+                </button>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg">
+              Sign in to PIMS
+            </button>
+          </form>
+
+          <footer class="auth-footer">
+            <span>All actions are audit-logged</span>
+            <a href="index.html" class="inline-link">Back to home</a>
+          </footer>
+        </section>
+      </div>
+    </main>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>

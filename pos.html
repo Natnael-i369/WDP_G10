@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Point of Sale (POS) — PIMS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="pharmacy.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="icon-rail" aria-label="Module rail">
+        <a
+          href="dashboard.html"
+          class="rail-brand"
+          title="PIMS — Selam Pharmacy"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true"
+            >local_pharmacy</span
+          >
+        </a>
+        <nav class="rail-nav" aria-label="Primary modules">
+          <a
+            href="dashboard.html"
+            class="rail-link is-active"
+            aria-label="Operations"
+            title="Operations"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >dashboard</span
+            >
+          </a>
+          <a
+            href="medicines.html"
+            class="rail-link"
+            aria-label="Medicines &amp; Inventory"
+            title="Medicines &amp; Inventory"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >medication</span
+            >
+          </a>
+          <a
+            href="suppliers.html"
+            class="rail-link"
+            aria-label="Purchasing &amp; Suppliers"
+            title="Purchasing &amp; Suppliers"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >local_shipping</span
+            >
+          </a>
+          <a
+            href="batches-fefo.html"
+            class="rail-link has-alert"
+            aria-label="Expiration &amp; Safety"
+            title="Expiration &amp; Safety"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >health_and_safety</span
+            >
+            <span class="rail-dot" aria-hidden="true"></span>
+          </a>
+          <a
+            href="reports.html"
+            class="rail-link"
+            aria-label="Financials &amp; Reports"
+            title="Financials &amp; Reports"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >bar_chart</span
+            >
+          </a>
+          <a
+            href="admin.html"
+            class="rail-link"
+            aria-label="Administration &amp; Security"
+            title="Administration &amp; Security"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >admin_panel_settings</span
+            >
+          </a>
+        </nav>
+        <div class="rail-footer">
+          <span
+            class="status-dot status-online"
+            title="Cloud Sync Active"
+          ></span>
+        </div>
+      </aside>
+
+      <aside
+        id="module-drawer"
+        class="side-drawer"
+        aria-label="Module navigation"
+      >
+        <div class="branch-header">
+          <strong>TANA Pharmacy</strong>
+          <small>Bahir-dar · Main</small>
+        </div>
+
+        <nav class="drawer-nav" aria-label="System pages">
+          <div class="drawer-group">
+            <span class="drawer-heading">Operations</span>
+            <a href="dashboard.html" class="drawer-link">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >dashboard</span
+              >
+              <span>Dashboard</span>
+            </a>
+            <a href="pos.html" class="drawer-link is-active">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >point_of_sale</span
+              >
+              <span>Point of Sale</span>
+            </a>
+            <a href="sales-history.html" class="drawer-link">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >receipt_long</span
+              >
+              <span>Sales History</span>
+            </a>
+            <a href="returns.html" class="drawer-link">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >assignment_return</span
+              >
+              <span>Returns &amp; Refunds</span>
+            </a>
+          </div>
+
+          <div class="drawer-group">
+            <span class="drawer-heading">Inventory &amp; Safety</span>
+            <a href="medicines.html" class="drawer-link">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >medication</span
+              >
+              <span>Medicines</span>
+            </a>
+            <a href="batches-fefo.html" class="drawer-link">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >inventory_2</span
+              >
+              <span>Batches &amp; FEFO</span>
+              <span class="count-badge badge-amber">14</span>
+            </a>
+            <a href="expired-damaged.html" class="drawer-link">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >report</span
+              >
+              <span>Expired &amp; Damaged</span>
+              <span class="count-badge badge-red">3</span>
+            </a>
+            <a href="stock-adjustment.html" class="drawer-link">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >fact_check</span
+              >
+              <span>Stock Adjustment</span>
+            </a>
+          </div>
+
+          <div class="drawer-group">
+            <span class="drawer-heading">Purchasing &amp; Finance</span>
+            <a href="suppliers.html" class="drawer-link">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >local_shipping</span
+              >
+              <span>Suppliers &amp; POs</span>
+            </a>
+            <a href="goods-receiving.html" class="drawer-link">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >inventory</span
+              >
+              <span>Goods Receiving</span>
+            </a>
+            <a href="reports.html" class="drawer-link">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >analytics</span
+              >
+              <span>Reports &amp; P&amp;L</span>
+            </a>
+            <a href="admin.html" class="drawer-link">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >settings</span
+              >
+              <span>Roles &amp; Audit Logs</span>
+            </a>
+          </div>
+        </nav>
+
+        <a href="mobile-pos.html" class="drawer-companion">
+          <span class="material-symbols-outlined" aria-hidden="true"
+            >smartphone</span
+          >
+          <span>Mobile Quick POS</span>
+        </a>
+      </aside>
+
+      <div class="workspace">
+        <header class="topbar">
+          <div class="topbar-title">
+            <button
+              type="button"
+              id="drawer-toggle"
+              class="icon-btn mobile-only"
+              aria-label="Toggle navigation"
+              aria-expanded="false"
+            >
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >menu</span
+              >
+            </button>
+            <div>
+              <h1>Point of Sale (POS)</h1>
+              <p class="subtitle">
+                Barcode checkout with automatic FEFO batch selection
+              </p>
+            </div>
+          </div>
+
+          <div class="topbar-search">
+            <label for="pos-barcode-search" class="sr-only"
+              >Scan barcode or search medicine</label
+            >
+            <span
+              class="material-symbols-outlined search-icon"
+              aria-hidden="true"
+              >qr_code_scanner</span
+            >
+            <input
+              id="pos-barcode-search"
+              type="search"
+              placeholder="Scan barcode or type generic / brand name..."
+            />
+          </div>
+
+          <div class="topbar-actions">
+            <span class="status-pill status-ok">
+              <span class="status-dot status-online" aria-hidden="true"></span>
+              <span>Offline queue ready</span>
+            </span>
+            <button
+              type="button"
+              id="hold-sale-btn"
+              class="icon-btn"
+              aria-label="Hold current sale"
+              title="Hold current sale"
+            >
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >pause_circle</span
+              >
+            </button>
+            <button type="button" id="new-sale-btn" class="btn btn-primary">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >point_of_sale</span
+              >
+              <span>New POS sale</span>
+            </button>
+          </div>
+        </header>
+
+        <main class="workspace-main split-grid-7-5">
+          <section class="pos-catalog" aria-label="Medicine catalog">
+            <div class="catalog-toolbar">
+              <div
+                class="filter-chips"
+                role="group"
+                aria-label="Medicine category"
+              >
+                <button
+                  type="button"
+                  class="chip is-active"
+                  data-category="all"
+                >
+                  All
+                </button>
+                <button type="button" class="chip" data-category="antibiotics">
+                  Antibiotics
+                </button>
+                <button type="button" class="chip" data-category="analgesics">
+                  Analgesics
+                </button>
+                <button type="button" class="chip" data-category="chronic">
+                  Chronic Care
+                </button>
+              </div>
+              <span class="helper-text"
+                >FEFO auto-assigns earliest valid batch</span
+              >
+            </div>
+
+            <div class="pos-grid">
+              <article
+                class="pos-item"
+                data-category="antibiotics"
+                data-name="Amoxicillin 500mg Cap"
+                data-batch="BCH-2512"
+                data-unit-label="20 caps"
+                data-price="90.00"
+              >
+                <div class="pos-item-top">
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=160&q=80"
+                    alt="Amoxicillin 500mg capsules"
+                  />
+                  <div>
+                    <h3>Amoxicillin 500mg Cap</h3>
+                    <p>Amoxil · Rx Required</p>
+                  </div>
+                  <span class="pill pill-amber">FEFO 18d</span>
+                </div>
+                <div class="pos-item-meta">
+                  <span class="mono">BCH-2512 · 140 caps</span>
+                  <strong>ETB 4.50 / cap</strong>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-block add-to-cart-btn"
+                >
+                  Add to cart
+                </button>
+              </article>
+
+              <article
+                class="pos-item"
+                data-category="analgesics"
+                data-name="Paracetamol 500mg Tab"
+                data-batch="BCH-2604"
+                data-unit-label="1 strip (10 tabs)"
+                data-price="18.00"
+              >
+                <div class="pos-item-top">
+                  <img
+                    src="https://images.unsplash.com/photo-1550572017-edd951aa8f72?auto=format&fit=crop&w=160&q=80"
+                    alt="Paracetamol 500mg tablets"
+                  />
+                  <div>
+                    <h3>Paracetamol 500mg Tab</h3>
+                    <p>Panadol · OTC</p>
+                  </div>
+                  <span class="pill pill-success">In stock</span>
+                </div>
+                <div class="pos-item-meta">
+                  <span class="mono">BCH-2604 · 920 tabs</span>
+                  <strong>ETB 18.00 / strip</strong>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-block add-to-cart-btn"
+                >
+                  Add to cart
+                </button>
+              </article>
+
+              <article
+                class="pos-item"
+                data-category="chronic"
+                data-name="Omeprazole 20mg Cap"
+                data-batch="BCH-2611"
+                data-unit-label="1 strip (10 caps)"
+                data-price="45.00"
+              >
+                <div class="pos-item-top">
+                  <img
+                    src="https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=160&q=80"
+                    alt="Omeprazole 20mg capsules"
+                  />
+                  <div>
+                    <h3>Omeprazole 20mg Cap</h3>
+                    <p>Losec · OTC</p>
+                  </div>
+                  <span class="pill pill-success">In stock</span>
+                </div>
+                <div class="pos-item-meta">
+                  <span class="mono">BCH-2611 · 340 caps</span>
+                  <strong>ETB 45.00 / strip</strong>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-block add-to-cart-btn"
+                >
+                  Add to cart
+                </button>
+              </article>
+
+              <article class="pos-item is-blocked" data-category="antibiotics">
+                <div class="pos-item-top">
+                  <img
+                    src="https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&w=160&q=80"
+                    alt="Ceftriaxone 1g injection"
+                  />
+                  <div>
+                    <h3>Ceftriaxone 1g Inj</h3>
+                    <p>Rocephin · Rx Required</p>
+                  </div>
+                  <span class="pill pill-red">Expired</span>
+                </div>
+                <div class="pos-item-meta">
+                  <span class="mono">BCH-2409 · Quarantined</span>
+                  <strong class="text-danger">Blocked</strong>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-disabled btn-block"
+                  disabled
+                >
+                  Cannot sell expired batch
+                </button>
+              </article>
+            </div>
+          </section>
+
+          <aside class="panel pos-cart" aria-label="Current receipt">
+            <header class="cart-header">
+              <div>
+                <h2>Current receipt</h2>
+                <p class="mono">INV-2026-0843 · Cashier: Hanna T.</p>
+              </div>
+              <span class="pill pill-neutral">Walk-in</span>
+            </header>
+
+            <ul id="pos-cart-list" class="cart-list">
+              <li class="cart-row" data-unit-price="45.00">
+                <div>
+                  <strong>Amoxicillin 500mg Cap</strong>
+                  <small class="mono">BCH-2512 (FEFO) · 20 caps</small>
+                </div>
+                <div class="cart-row-controls">
+                  <div class="qty-stepper">
+                    <button
+                      type="button"
+                      class="qty-dec"
+                      aria-label="Decrease quantity"
+                    >
+                      −
+                    </button>
+                    <span class="qty-val">2</span>
+                    <button
+                      type="button"
+                      class="qty-inc"
+                      aria-label="Increase quantity"
+                    >
+                      +
+                    </button>
+                  </div>
+                  <strong class="line-total">ETB 90.00</strong>
+                </div>
+              </li>
+
+              <li class="cart-row" data-unit-price="45.00">
+                <div>
+                  <strong>Omeprazole 20mg Cap</strong>
+                  <small class="mono">BCH-2611 · 1 strip (10 caps)</small>
+                </div>
+                <div class="cart-row-controls">
+                  <div class="qty-stepper">
+                    <button
+                      type="button"
+                      class="qty-dec"
+                      aria-label="Decrease quantity"
+                    >
+                      −
+                    </button>
+                    <span class="qty-val">1</span>
+                    <button
+                      type="button"
+                      class="qty-inc"
+                      aria-label="Increase quantity"
+                    >
+                      +
+                    </button>
+                  </div>
+                  <strong class="line-total">ETB 45.00</strong>
+                </div>
+              </li>
+            </ul>
+
+            <div
+              class="payment-selector"
+              role="group"
+              aria-label="Payment method"
+            >
+              <span class="field-label">Payment method</span>
+              <div class="payment-grid">
+                <button
+                  type="button"
+                  class="payment-option is-selected"
+                  data-method="Telebirr"
+                >
+                  Telebirr
+                </button>
+                <button
+                  type="button"
+                  class="payment-option"
+                  data-method="CBE Birr"
+                >
+                  CBE Birr
+                </button>
+                <button type="button" class="payment-option" data-method="Cash">
+                  Cash
+                </button>
+              </div>
+            </div>
+
+            <dl class="receipt-summary">
+              <div>
+                <dt>Subtotal</dt>
+                <dd id="cart-subtotal">ETB 135.00</dd>
+              </div>
+              <div>
+                <dt>Tax (Exempt · Essential Meds)</dt>
+                <dd>ETB 0.00</dd>
+              </div>
+              <div class="summary-total">
+                <dt>Total due</dt>
+                <dd id="cart-total">ETB 135.00</dd>
+              </div>
+            </dl>
+
+            <button
+              type="button"
+              id="complete-sale-btn"
+              class="btn btn-primary btn-block btn-lg"
+            >
+              Complete sale &amp; print receipt
+            </button>
+          </aside>
+        </main>
+      </div>
+    </div>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
